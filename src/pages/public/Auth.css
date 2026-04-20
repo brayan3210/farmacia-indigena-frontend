@@ -1,0 +1,57 @@
+.auth-page {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1rem;
+  background: var(--surface-2);
+}
+.auth-card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  padding: 2.75rem 2.5rem;
+  width: 100%;
+  max-width: 420px;
+  border-top: 4px solid var(--gold);
+}
+.auth-header { text-align: center; margin-bottom: 2rem; }
+.auth-logo {
+  width: 56px;
+  height: 56px;
+  background: var(--navy);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin: 0 auto .9rem;
+}
+.auth-header h1 { font-size: 1.6rem; font-weight: 900; margin-bottom: .35rem; color: var(--text); letter-spacing: -.02em; }
+.auth-header p { font-size: .88rem; color: var(--text-2); }
+.auth-form { display: flex; flex-direction: column; gap: 1.1rem; }
+.auth-divider { margin: 1.25rem 0; }
+.demo-accounts {
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  padding: .85rem 1rem;
+  font-size: .78rem;
+  color: var(--text-2);
+  line-height: 1.9;
+}
+.demo-accounts p strong { color: var(--text); }
+.auth-footer { text-align: center; margin-top: 1.5rem; font-size: .88rem; color: var(--text-2); }
+.auth-footer a { color: var(--blue-hospital); font-weight: 700; }
+.auth-footer a:hover { color: var(--gold); }
+
+.auth-form .btn-primary {
+  background: var(--blue-hospital);
+  border-color: var(--blue-hospital);
+  padding: .8rem 1.5rem;
+  font-size: .95rem;
+}
+.auth-form .btn-primary:hover:not(:disabled) {
+  background: var(--navy);
+  border-color: var(--navy);
+}

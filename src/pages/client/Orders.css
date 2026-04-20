@@ -1,0 +1,26 @@
+.orders-page { padding: 2.5rem 0 4rem; }
+.orders-list { display: flex; flex-direction: column; gap: .75rem; }
+.order-card {
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow .2s, transform .2s, border-color .2s;
+  gap: 1rem;
+  cursor: pointer;
+}
+.order-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateX(4px);
+  border-color: rgba(36,113,163,.2);
+}
+.order-card-left { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.order-card-left strong { font-size: .95rem; color: var(--text); font-weight: 700; }
+.order-card-left span { font-size: .82rem; color: var(--text-2); }
+.order-card-right { display: flex; align-items: center; gap: 1.5rem; flex-shrink: 0; }
+.order-card-right span { font-size: .85rem; color: var(--text-2); }
+.order-card-right strong { font-size: 1rem; font-weight: 900; color: var(--blue-hospital); }
